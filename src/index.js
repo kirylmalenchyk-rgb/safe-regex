@@ -5,6 +5,8 @@ const DEFAULT_SAFE_REP_LIMIT = 25;
 const RET_IS_SAFE = true;
 const RET_IS_VULNERABLE = false;
 
+
+
 class Args {
   constructor(regExp, analyzerOptions) {
     this.regExp = regExp;
