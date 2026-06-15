@@ -1,3 +1,5 @@
+const a = 0;
+
 // Generic options
 class AnalyzerOptions {
   constructor(heuristic_replimit) {
